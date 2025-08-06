@@ -9,9 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@effect-rx/rx-react": "^0.42.4",
+    "effect": "^3.17.6",
+    "next": "^15.4.2-canary.31",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "next": "15.3.3"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "typescript": "^5",
